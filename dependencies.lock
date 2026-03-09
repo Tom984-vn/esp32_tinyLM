@@ -1,4 +1,10 @@
 dependencies:
+  esp-dl:
+    dependencies: []
+    source:
+      path: D:\esp-dl-3.2.0\esp-dl
+      type: local
+    version: 3.2.0
   espressif/dl_fft:
     component_hash: 
       7dadbd644c0d7ba4733cc3726ec4cff6edf27b043725e1115861dec1609a3d28
@@ -21,6 +27,17 @@ dependencies:
       registry_url: https://components.espressif.com/
       type: service
     version: 1.7.0
+  espressif/esp-nn:
+    component_hash: 
+      f4633a02f05fef53b80de65ade1f733ebdef637e4c8b8be4eb11f5e27f6d9f3e
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.1.2
   espressif/esp_new_jpeg:
     component_hash: 
       e6af208a875abd0ecfc0213d3751a11b504b463ebde6930f24096047925fa5c1
@@ -44,9 +61,11 @@ dependencies:
     version: 5.5.2
 direct_dependencies:
 - espressif/dl_fft
+- espressif/esp-dl
 - espressif/esp-dsp
+- espressif/esp-nn
 - espressif/esp_new_jpeg
 - idf
-manifest_hash: 6dec03fa6a28883aa9cff3ec6e6a9db96efd9e643ca60bcf78ddb3d81937d6a4
+manifest_hash: ca5537fffc8805b45617ff80a0252aff60422be6fef780b2c4802db88ef00201
 target: esp32s3
 version: 2.0.0

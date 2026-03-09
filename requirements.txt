@@ -1,4 +1,8 @@
 transformers
-torch
-onnx
-onnxscript
+torch>=2.0.0
+onnx>=1.14.0,<1.18.0
+onnxruntime>=1.19.0
+onnx-ir==0.2.0
+#onnxscript
+esp-ppq
+datasets
